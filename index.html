@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nestlé: Good food, Good life | Redesign</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="image/logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <script>
+        if (localStorage.getItem('theme') === 'light') {
+            document.body.classList.add('light-mode');
+        }
+    </script>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="/">
+                    <img src="image/logo2.png" alt="Nestlé Logo" class="logo-img logo-dark-static">    
+                    <img src="image/logo2.png" alt="Nestlé Logo" class="logo-img logo-light-top">
+                    <img src="image/logo1.png" alt="Nestlé Icon" class="logo-img logo-light-scrolled">
+                </a>
+                <h2>Good food, Good life</h2>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#brands">Our Brands</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Investors</a></li>
+                    <li>
+                        <form class="search-form" role="search">
+                            <input type="search" class="search-input" placeholder="Search..." aria-label="Search">
+                            <button type="submit" class="search-button" aria-label="Submit search">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18px" height="18px"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+                            </button>
+                        </form>
+                    </li>
+                    <li>
+                        <button id="theme-toggle" aria-label="Toggle theme">
+                            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24px" height="24px"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 12c0 5.52 4.48 10 10 10s10-4.48 10-10S17.52 2 12 2 2 6.48 2 12zm2 0c0-4.42 3.58-8 8-8s8 3.58 8 8-3.58 8-8 8-8-3.58-8-8z"/></svg>
+                            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24px" height="24px"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9c0-3.03 2.47-5.5 5.5-5.5.08 0 .16 0 .24.01C10.74 7.79 10 9.24 10 11c0 2.21 1.79 4 4 4 .78 0 1.48-.26 2.08-.68.13.43.22.88.22 1.36 0 3.31-2.69 6-6 6-4.97 0-9-4.03-9-9z"/></svg>
+                        </button>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1: HERO CAROUSEL -->
+        <section id="hero-carousel">
+            <div class="hero-slides-container"></div>
+            <div class="hero-content">
+                <h1 id="hero-headline"></h1>
+                <p id="hero-subheadline"></p>
+                <a href="#" class="btn hero-btn">Read More</a>
+            </div>
+            <div class="hero-dots"></div>
+        </section>
+
+        <!-- SECTION 2: BRANDS SHOWCASE -->
+        <section id="brands" class="section-padding scroll-fade-section">
+            <div class="container">
+                <h2 class="section-title">Part of Your Everyday Moments</h2>
+                <p class="section-subtitle">Brands you know and love, from morning coffee to evening treats.</p>
+            </div>
+            <div class="brand-carousel-container">
+                <div class="brand-carousel-track">
+                    <div class="brand-slide"><img src="image/Nescafe.webp" alt="Nescafé"><p class="brand-name">Nescafé</p></div>
+                    <div class="brand-slide"><img src="image/kitkat.jpg" alt="KitKat"><p class="brand-name">KitKat</p></div>
+                    <div class="brand-slide"><img src="image/kitty.jpeg" alt="Purina"><p class="brand-name">Purina</p></div>
+                    <div class="brand-slide"><img src="image/Häagen-Dazs.jpeg" alt="Häagen-Dazs"><p class="brand-name">Häagen-Dazs</p></div>
+                    <div class="brand-slide"><img src="image/perrier.jpg" alt="Perrier"><p class="brand-name">Perrier</p></div>
+                    <div class="brand-slide"><img src="image/DiGiorno.jpeg" alt="DiGiorno"><p class="brand-name">DiGiorno</p></div>
+                </div>
+                <div class="brand-carousel-track">
+                    <div class="brand-slide"><img src="image/Nescafe.webp" alt="Nescafé"><p class="brand-name">Nescafé</p></div>
+                    <div class="brand-slide"><img src="image/kitkat.jpg" alt="KitKat"><p class="brand-name">KitKat</p></div>
+                    <div class="brand-slide"><img src="image/kitty.jpeg" alt="Purina"><p class="brand-name">Purina</p></div>
+                    <div class="brand-slide"><img src="image/Häagen-Dazs.jpeg" alt="Häagen-Dazs"><p class="brand-name">Häagen-Dazs</p></div>
+                    <div class="brand-slide"><img src="image/perrier.jpg" alt="Perrier"><p class="brand-name">Perrier</p></div>
+                    <div class="brand-slide"><img src="image/DiGiorno.jpeg" alt="DiGiorno"><p class="brand-name">DiGiorno</p></div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- SECTION 3: PILLARS -->
+        <section id="pillars" class="section-padding scroll-fade-section">
+            <div class="container">
+                <h2 class="section-title anim-on-scroll">Our Commitments</h2>
+                <p class="section-subtitle anim-on-scroll">Driving progress on our journey to a more sustainable future.</p>
+                <div class="pillar-grid">
+                    <div class="pillar-card anim-on-scroll">
+                        <div class="card-image-container"><img src="image/aboutnestle.webp" alt="Nestlé History"></div>
+                        <div class="card-content">
+                            <h3 class="card-title color-blue">About Nestlé</h3>
+                            <p class="card-description">The world's largest food and beverage company, with a rich history of over 150 years.</p>
+                            <a href="#" class="card-link">READ MORE</a>
+                        </div>
+                    </div>
+                    <div class="pillar-card anim-on-scroll">
+                        <div class="card-image-container"><img src="image/announcement.jpg" alt="Sustainability"></div>
+                        <div class="card-content">
+                            <h3 class="card-title color-green">Sustainability</h3>
+                            <p class="card-description">Creating shared value for communities and our planet through responsible practices.</p>
+                            <a href="#" class="card-link">READ MORE</a>
+                        </div>
+                    </div>
+                    <div class="pillar-card anim-on-scroll">
+                        <div class="card-image-container"><img src="image/ourbrand.webp" alt="Our Brands"></div>
+                        <div class="card-content">
+                            <h3 class="card-title color-pink">Our Brands</h3>
+                            <p class="card-description">Discover how our diverse range of brands are a part of everyday life for millions.</p>
+                            <a href="#" class="card-link">READ MORE</a>
+                        </div>
+                    </div>
+                    <div class="pillar-card anim-on-scroll">
+                        <div class="card-image-container"><img src="image/carrer.webp" alt="Careers"></div>
+                        <div class="card-content">
+                            <h3 class="card-title color-cyan">Careers</h3>
+                            <p class="card-description">Explore opportunities and make the most of your potential with a career at Nestlé.</p>
+                            <a href="#" class="card-link">READ MORE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: LATEST NEWS -->
+        <section id="latest-news" class="section-padding scroll-fade-section">
+            <div class="container">
+                <div class="news-container">
+                    <div class="news-header">
+                        <h2 class="news-section-title anim-on-scroll">Latest news</h2>
+                        <a href="#" class="btn-view-all anim-on-scroll">View all</a>
+                    </div>
+                    <div class="news-articles">
+                        <article class="news-item anim-on-scroll">
+                            <p class="news-date">OCT 01, 2025</p>
+                            <h4 class="news-title">Nestlé India Signs Mou With Ministry Of Food Processing Industries At World Food India Summit</h4>
+                            <a href="#" class="news-link">→</a>
+                        </article>
+                        <article class="news-item anim-on-scroll">
+                            <p class="news-date">SEP 26, 2025</p>
+                            <h4 class="news-title">NESCAFÉ brings Cold Coffee chill to Pujo fever at West Bengal's top pandals</h4>
+                            <a href="#" class="news-link">→</a>
+                        </article>
+                        <article class="news-item anim-on-scroll">
+                            <p class="news-date">SEP 24, 2025</p>
+                            <h4 class="news-title">2 legends. 3 heavenly sweets. 1 partnership for the ages.</h4>
+                            <a href="#" class="news-link">→</a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- SECTION 5: INTERACTIVE BRAND CAROUSEL -->
+        <section id="interactive-brands" class="section-padding scroll-fade-section">
+            <div class="container">
+                <h2 class="section-title anim-on-scroll">EXPLORE a selection of our brands</h2>
+            </div>
+            <div class="flat-carousel-container anim-on-scroll">
+                <div class="carousel-track"></div>
+                <button class="carousel-arrow prev" aria-label="Previous">&lt;</button>
+                <button class="carousel-arrow next" aria-label="Next">&gt;</button>
+            </div>
+            <div class="container anim-on-scroll" style="text-align: center; margin-top: 2rem;">
+                <a href="#" class="btn-view-all-brands">View all brands <span style="font-size: 1.2em;">↗</span></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <h4>About Nestlé</h4>
+                <ul>
+                    <li><a href="#">Our History</a></li>
+                    <li><a href="#">Leadership</a></li>
+                    <li><a href="#">Nestlé worldwide</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Our Impact</h4>
+                <ul>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Community</a></li>
+                    <li><a href="#">Nutrition</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Social Media</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <div class="logo">
+                     <a href="/">
+                        <img src="image/logo2.png" alt="Nestlé Logo" class="logo-dark">
+                    </a>
+                </div>
+                <p class="footer-legal">&copy; 2024 Nestlé. All rights reserved.</p>
+                <p class="footer-legal"><a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
