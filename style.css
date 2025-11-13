@@ -942,24 +942,24 @@ body.light-mode .footer-column a{
     }
 }
 @media (max-width: 768px) {
-    .hero-content h1{ 
-        font-size: 2.5rem;
-    }
-    .hero-content p{ 
-        font-size: 1.1rem; 
-    }
-    .main-header{
-        padding: 0.5rem 0; 
-    }
-    .main-nav{ 
-        display: none; 
-    }
+  .hero-content h1{ 
+    font-size: 2.5rem;
+  }
+  .hero-content p{ 
+    font-size: 1.1rem; 
+  }
+  .main-header{
+    padding: 0.5rem 0; 
+  }
+  .main-nav{ 
+    display: none; 
+  }
 }
 @media (max-width: 576px) {
-    .pillar-grid{ 
-        grid-template-columns: 1fr; 
-    }
-    .news-articles{
-        grid-template-columns: 1fr; 
-    }
+  .pillar-grid{ 
+    grid-template-columns: 1fr; 
+  }
+  .news-articles{
+    grid-template-columns: 1fr; 
+  }
 }
